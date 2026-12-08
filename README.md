@@ -116,6 +116,7 @@ If you find this helpful, please give us a Star!
 - [Writesonic](https://aitools.inc/tools/writesonic) - Craft compelling content that drives results [![link]](https://writesonic.com/)
 - [Copy AI](https://aitools.inc/tools/copy-ai) - Supercharge your marketing copy [![link]](https://www.copy.ai/)
 - [Cohesive](https://aitools.inc/tools/cohesive) - Transform ideas into polished masterpieces [![link]](https://cohesive.so/)
+- [EndSchool](https://endschool.today/) - AI humanizer with proof that your text passes detectors, plus side-by-side before/after comparison [![link]](https://endschool.today/)
 
 ### AI Content Repurposing Tools
 
