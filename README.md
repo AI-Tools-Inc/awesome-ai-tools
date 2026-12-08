@@ -357,6 +357,8 @@ If you find this helpful, please give us a Star!
 - [Jammable](https://aitools.inc/tools/jammable) - Train custom voices and create musical duets [![link]](https://www.jammable.com/)
 - [Uppbeat](https://aitools.inc/tools/uppbeat) - Elevate your videos with hassle-free music [![link]](https://uppbeat.io/)
 - [Soundraw](https://aitools.inc/tools/soundraw) - Generate royalty-free music [![link]](https://soundraw.io/)
+- [Name in Tune](https://nameintune.com/) - Create personalized English song gifts with editable lyrics, paid MP3/WAV recordings, and a private gift page.
+
 
 ### AI Voice Changers & Voice Cloners
 
