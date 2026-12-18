@@ -76,8 +76,7 @@ If you find this helpful, please give us a Star!
 
 - [GitHub Copilot](https://aitools.inc/tools/github-copilot) - Code smarter, build faster [![link]](https://github.com/features/copilot)
 - [Cursor](https://www.cursor.com/) - Supercharge your coding workflow [![link]](https://www.cursor.com/)
-- [tabnine](https://aitools.inc/tools/tabnine) - Supercharge your coding workflow [![link]](https://www.tabnine.com/)
-- [Codeium](https://aitools.inc/tools/codeium) - Elevate your code with intelligent testing [![link]](https://codeium.com/)
+- [Devin](https://devin.ai/) - Hand coding tasks to an autonomous agent [![link]](https://devin.ai/)
 - [Phind](https://aitools.inc/tools/phind) - From idea to code in record time [![link]](https://www.phind.com/search?home=true)
 - [Code Snippets AI](https://aitools.inc/tools/code-snippets-ai) - Revolutionize your coding workflow [![link]](https://codesnippets.ai/)
 - [Workik AI](https://aitools.inc/tools/workik-ai) - Code smarter with context-aware assistance [![link]](https://workik.com/)
@@ -126,7 +125,7 @@ If you find this helpful, please give us a Star!
 
 ### AI Copywriting Tools
 
-- [Japser](https://aitools.inc/tools/jasper-ai) - Craft compelling content at lightning speed [![link]](https://www.jasper.ai/)
+- [Jasper](https://aitools.inc/tools/jasper-ai) - Craft compelling content at lightning speed [![link]](https://www.jasper.ai/)
 - [Quillbot](https://aitools.inc/tools/quillbot) - Write better, faster, and clearer [![link]](https://quillbot.com/)
 - [Anyword](https://aitools.inc/tools/anyword) - Create high-converting copy at scale [![link]](https://anyword.com/)
 - [Sudowrite](https://aitools.inc/tools/sudowrite) - Your AI writing partner [![link]](https://www.sudowrite.com)
@@ -137,24 +136,21 @@ If you find this helpful, please give us a Star!
 
 ### AI Content Repurposing Tools
 
-- [Munch](https://aitools.inc/tools/munch) - Transform lengthy videos into viral clips [![link]](https://www.mcd3kdsrk.com/9HZJBK/2CTPL/)
+- [Munch](https://aitools.inc/tools/munch) - Transform lengthy videos into viral clips [![link]](https://www.getmunch.com/)
 - [Castmagic](https://aitools.inc/tools/castmagic) - Transform your conversations into content gold [![link]](https://www.castmagic.io/)
-- [Vidyo AI](https://aitools.inc/tools/vidyo-ai) - Repurpose your content for social media success [![link]](https://vidyo.ai/)
+- [quso.ai](https://aitools.inc/tools/vidyo-ai) - Repurpose your content for social media success [![link]](https://quso.ai/)
 - [Flowjin](https://aitools.inc/tools/flowjin) - Repurpose long videos into captivating short clips [![link]](https://www.flowjin.com/)
 - [OpusClip](https://aitools.inc/tools/opusclip) - Repurpose your videos into social media gold [![link]](https://www.opus.pro/)
 - [Unifire AI](https://aitools.inc/tools/unifire-ai) - Transform one upload into endless formats [![link]](https://www.unifire.ai/)
 - [Vizard](https://aitools.inc/tools/vizard) - Transform lengthy content into captivating clips [![link]](https://vizard.ai/)
 - [Chopcast](https://aitools.inc/tools/chopcast) - Turn long videos into bite-sized social content [![link]](https://www.chopcast.io/)
 - [Wisecut AI](https://aitools.inc/tools/wisecut-ai) - Transform long videos into viral-worthy clips [![link]](https://www.wisecut.ai/)
-- [Flickify](https://aitools.inc/tools/flickify) - Effortlessly turn articles into engaging videos [![link]](https://www.flickify.com/)
-- [Powder](https://aitools.inc/tools/powder) - Turn long streams into viral-ready clips [![link]](https://powder.gg/)
 
 ### AI SEO Tools
 
 - [Machined](https://aitools.inc/tools/machined) - Elevate your SEO game with automated clusters [![link]](https://machined.ai/)
 - [BacklinkGPT](https://aitools.inc/tools/backlinkgpt) - Streamline your backlink acquisition process [![link]](https://www.backlinkgpt.com/)
 - [AISEO](https://aitools.inc/tools/aiseo) - Transform your ideas into engaging content [![link]](https://aiseo.ai/)
-- [Drafthorse AI](https://aitools.inc/tools/drafthorse-ai) - Your SEO content engine for rapid growth [![link]](https://www.drafthorseai.com/)
 - [RivalFlowAI](https://aitools.inc/tools/rivalflowai) - Transform existing content into ranking powerhouses [![link]](https://www.rivalflow.com/)
 - [Quattr](https://aitools.inc/tools/quattr) - Unlock your site's organic growth potential [![link]](https://www.quattr.com/)
 - [Writeseed](https://aitools.inc/tools/writeseed) - Transform your ideas into polished prose [![link]](https://writeseed.com/)
@@ -183,7 +179,6 @@ If you find this helpful, please give us a Star!
 ### AI UGC Tools
 
 - [Uplifted AI](https://aitools.inc/tools/uplifted-ai) - Transform customers into your best marketers [![link]](https://www.uplifted.ai/)
-- [UGCscripts](https://aitools.inc/tools/ugcscripts) - Craft compelling UGC scripts effortlessly [![link]](https://www.ugcscripts.com/)
 
 ### AI Social Media Research Tools
 
@@ -193,7 +188,6 @@ If you find this helpful, please give us a Star!
 
 ### AI Sales Assistants
 
-- [Tome](https://aitools.inc/tools/tome) - Close more deals [![link]](https://tome.app/)
 - [REP AI](https://aitools.inc/tools/rep-ai) - Transform window shoppers into loyal customers [![link]](https://www.hellorep.ai/)
 
 ### AI Prospecting & Cold Email Tools
@@ -202,7 +196,6 @@ If you find this helpful, please give us a Star!
 - [Woodpecker](https://aitools.inc/tools/woodpecker) - Cold emails made easy [![link]](https://woodpecker.co/pp/aitools/home)
 - [Snov.io](https://aitools.inc/tools/snov-io) - Automate your sales process and connect with more leads [![link]](https://snov.io/)
 - [Smartwriter](https://aitools.inc/tools/smartwriter) - Automate personalized emails in seconds [![link]](https://www.smartwriter.ai/)
-- [Quicklines](https://aitools.inc/tools/quicklines) - Boost your email response rate [![link]](https://www.quicklines.ai/)
 - [Instantly](https://aitools.inc/tools/instantly) - Turn leads into clients with unlimited email outreach [![link]](https://instantly.ai/)
 - [Nureply](https://aitools.inc/tools/nureply) - Effortlessly send personalized emails [![link]](https://nureply.com/)
 - [Leadzen AI](https://aitools.inc/tools/leadzen-ai) - Accelerate your sales pipeline with precision [![link]](https://leadzen.ai/)
@@ -219,10 +212,10 @@ If you find this helpful, please give us a Star!
 
 ### AI Image Editors
 
-- [Lensa](https://aitools.inc/tools/lensa) - Transform your photos with one tap [![link]](https://prisma-ai.com/lensa)
+- [Lensa](https://aitools.inc/tools/lensa) - Transform your photos with one tap [![link]](https://lensa.app/)
 - [Dzine AI](https://aitools.inc/tools/dzine-ai) - Simple AI image editing [![link]](https://www.dzine.ai/)
 - [Adobe Photoshop](https://aitools.inc/tools/adobe-photoshop) - Turn your ideas into stunning visuals [![link]](https://www.adobe.com/products/photoshop.html)
-- [Playground AI](https://aitools.inc/tools/playground-ai) - Create and edit images like a pro [![link]](https://playground.com/)
+- [Playground AI](https://aitools.inc/tools/playground-ai) - Create and edit images like a pro [![link]](https://playgroundai.com/)
 - [Pixlr](https://aitools.inc/tools/pixlr) - Create professional-grade images in minutes [![link]](https://pixlr.com/)
 - [Vance AI](https://aitools.inc/tools/vance-ai) - Remove backgrounds with precision and ease [![link]](https://vanceai.com/)
 
@@ -251,10 +244,8 @@ If you find this helpful, please give us a Star!
 
 ### AI Product Photo Tools
 
-- [Virtulook](https://aitools.inc/tools/virtulook) - Transform your product photos into high-converting visuals [![link]](https://virtulook.wondershare.com/)
 - [Flair AI](https://aitools.inc/tools/flair-ai) - Generate stunning product photos with AI [![link]](https://flair.ai/)
 - [Caspa AI](https://aitools.inc/tools/caspa-ai) - Elevate your product photos with AI [![link]](https://www.caspa.ai/)
-- [Gemy AI](https://aitools.inc/tools/gemy-ai) - Create studio-quality product images instantly [![link]](https://gemy.ai/)
 - [Pebblely](https://aitools.inc/tools/pebblely) - Elevate your product imagery effortlessly [![link]](https://pebblely.com/)
 - [ProductAI](https://aitools.inc/tools/product-ai) - Transform ordinary photos into sales magnets [![link]](https://www.productai.photo/)
 - [Vmake AI](https://aitools.inc/tools/vmake-ai) - Elevate your product photos effortlessly [![link]](https://vmake.ai/)
@@ -267,7 +258,6 @@ If you find this helpful, please give us a Star!
 
 ### AI Thumbnail Makers
 
-- [Thumbly](https://aitools.inc/tools/thumbly) - Skyrocket your video views with captivating thumbnails [![link]](https://www.thumbly.io/)
 - [Pikzels](https://aitools.inc/tools/pikzels) - Create thumbnails that captivate viewers [![link]](https://www.pikzels.com/)
 - [vidIQ](https://aitools.inc/tools/vidiq) - Accelerate your YouTube audience growth [![link]](https://vidiq.com/)
 
@@ -275,13 +265,12 @@ If you find this helpful, please give us a Star!
 
 ### AI Video Generators
 
-- [Runway](https://aitools.inc/tools/runway) - Unleash impossible video creations [![link]](https://runwayml.com/)
+- [Runway](https://aitools.inc/tools/runway) - Unleash impossible video creations [![link]](https://runway.com/)
 - [invideo AI](https://aitools.inc/tools/invideo-ai) - Create publish-ready videos with text prompts [![link]](https://invideo.io/ai/)
 - [Fliki](https://aitools.inc/tools/fliki) - Turn your text into captivating videos [![link]](https://fliki.ai/)
 - [Genmo AI](https://aitools.inc/tools/genmo-ai) - Bring your stories to life through video [![link]](https://www.genmo.ai/)
-- [Wonder Studio](https://aitools.inc/tools/wonder-studio) - Bring CG characters to life effortlessly [![link]](https://wonderdynamics.com/)
+- [Autodesk Flow Studio](https://aitools.inc/tools/wonder-studio) - Bring CG characters to life effortlessly [![link]](https://www.autodesk.com/products/flow-studio)
 - [Vidnoz](https://aitools.inc/tools/vidnoz) - Turn text into professional videos [![link]](https://www.vidnoz.com)
-- [Deepshot AI](https://aitools.inc/tools/deepshot-ai) - Reimagine video editing possibilities [![link]](https://www.deepshot.ai/)
 - [HeyGen](https://aitools.inc/tools/heygen) - Scale your video content effortlessly [![link]](https://www.heygen.com/)
 
 ### AI Video Editors
@@ -290,7 +279,6 @@ If you find this helpful, please give us a Star!
 - [Veed IO](https://aitools.inc/tools/veed-io) - Elevate your content with easy video editing [![link]](https://www.veed.io/)
 - [Capcut](https://aitools.inc/tools/capcut) - Elevate your content with powerful editing tools [![link]](https://www.capcut.com/)
 - [Jupitrr AI Video Maker](https://aitools.inc/tools/jupitrr) - Supercharge your content with relevant B-roll [![link]](https://jupitrr.com/)
-- [Flickify](https://aitools.inc/tools/flickify) - Effortlessly turn articles into engaging videos [![link]](https://www.flickify.com/)
 - [FlexClip](https://aitools.inc/tools/flexclip) - Elevate your content with effortless video editing [![link]](https://www.flexclip.com/)
 - [Nova AI](https://aitools.inc/tools/nova-ai) - Transform raw footage into captivating content [![link]](https://wearenova.ai/)
 - [Clipchamp](https://aitools.inc/tools/clipchamp) - Transform your footage into captivating videos [![link]](https://clipchamp.com/)
@@ -302,7 +290,6 @@ If you find this helpful, please give us a Star!
 - [Syllaby](https://aitools.inc/tools/syllaby) - Transform ideas into viral social videos [![link]](https://syllaby.io/)
 - [ShortMake](https://aitools.inc/tools/shortmake) - Turn simple ideas into engaging short-form videos [![link]](https://app.shortmake.com/)
 - [Vsub](https://aitools.inc/tools/vsub) - Streamline your faceless channel creation [![link]](https://vsub.io/)
-- [Powder](https://aitools.inc/tools/powder) - Turn long streams into viral-ready clips [![link]](https://powder.gg/)
 - [Flowjin](https://aitools.inc/tools/flowjin) - Repurpose long videos into captivating short clips [![link]](https://www.flowjin.com/)
 - [Vizard](https://aitools.inc/tools/vizard) - Transform lengthy content into captivating clips [![link]](https://vizard.ai/)
 - [Chopcast](https://aitools.inc/tools/chopcast) - Turn long videos into bite-sized social content [![link]](https://www.chopcast.io/)
@@ -328,7 +315,7 @@ If you find this helpful, please give us a Star!
 
 ### AI Animation Tools
 
-- [Wonder Studio](https://aitools.inc/tools/wonder-studio) - Bring CG characters to life effortlessly [![link]](https://wonderdynamics.com/)
+- [Autodesk Flow Studio](https://aitools.inc/tools/wonder-studio) - Bring CG characters to life effortlessly [![link]](https://www.autodesk.com/products/flow-studio)
 - [DeepMotion](https://aitools.inc/tools/deepmotion) - Transform videos into lifelike 3D animations [![link]](https://www.deepmotion.com/)
 - [Animaker](https://aitools.inc/tools/animaker) - Transform your story into captivating animations [![link]](https://www.animaker.com/)
 - [Krikey AI](https://aitools.inc/tools/krikey-ai) - Bring your 3D ideas to life in minutes [![link]](https://www.krikey.ai/)
@@ -339,10 +326,9 @@ If you find this helpful, please give us a Star!
 ### AI Text To Speech Tools
 
 - [ElevenLabs](https://aitools.inc/tools/elevenlabs) - Create lifelike AI voices in minutes [![link]](https://elevenlabs.io/)
-- [LOVO AI](https://aitools.inc/tools/lovo-ai) - Natural AI voices at your fingertips [![link]](https://lovo.ai/)
 - [Respeecher](https://aitools.inc/tools/respeecher) - AI-powered voice transformation [![link]](https://www.respeecher.com/)
 - [Speechify](https://aitools.inc/tools/speechify) - Listen to anything, anytime, anywhere [![link]](https://speechify.com/)
-- [WellSaid](https://aitools.inc/tools/wellsaid) - Create professional voiceovers with natural AI voices [![link]](https://wellsaidlabs.com/)
+- [WellSaid](https://aitools.inc/tools/wellsaid) - Create professional voiceovers with natural AI voices [![link]](https://www.wellsaid.io/)
 - [Murf AI](https://aitools.inc/tools/murf-ai) - Instantly convert text into lifelike audio [![link]](https://murf.ai/)
 - [Audyo](https://aitools.inc/tools/audyo) - Transform text into captivating speech [![link]](https://www.audyo.ai/)
 
@@ -375,7 +361,7 @@ If you find this helpful, please give us a Star!
 - [Udio](https://aitools.inc/tools/udio) - Transform text into your own music [![link]](https://www.udio.com/)
 - [Beatoven](https://aitools.inc/tools/beatoven) - Craft music that fits your story [![link]](https://www.beatoven.ai/)
 - [Loudly AI](https://aitools.inc/tools/loudly-ai) - AI music creation at your fingertips [![link]](https://www.loudly.com/)
-- [Riffusion](https://aitools.inc/tools/riffusion) - Compose unique songs from simple prompts [![link]](https://www.riffusion.com/)
+- [Google Flow Music](https://www.flowmusic.app/) - Compose unique songs from simple prompts [![link]](https://www.flowmusic.app/)
 - [Boomy](https://aitools.inc/tools/boomy) - Create, stream, and earn from original songs [![link]](https://boomy.com/)
 - [Jammable](https://aitools.inc/tools/jammable) - Train custom voices and create musical duets [![link]](https://www.jammable.com/)
 - [Uppbeat](https://aitools.inc/tools/uppbeat) - Elevate your videos with hassle-free music [![link]](https://uppbeat.io/)
