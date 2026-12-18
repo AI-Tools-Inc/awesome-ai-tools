@@ -8,6 +8,19 @@ A curated list of awesome AI tools to help automate your workflows and 10x your 
 
 If you find this helpful, please give us a Star!
 
+<p align="center"><sub>Sponsored by</sub></p>
+
+<p align="center">
+  <a href="https://tryklint.ai/?utm_source=github&utm_medium=awesome-ai-tools&utm_campaign=sponsor">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AI-Tools-Inc/Awesome-AI-Tools/main/klint_sponsor_dark.png">
+      <img src="https://raw.githubusercontent.com/AI-Tools-Inc/Awesome-AI-Tools/main/klint_sponsor.png" alt="Klint: social media context for your AI agent" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center"><b><a href="https://tryklint.ai/?utm_source=github&utm_medium=awesome-ai-tools&utm_campaign=sponsor">Klint</a></b> gives your AI agent social media context: spot trends, find influencers and see what's working on TikTok, Instagram, YouTube, X, Reddit and LinkedIn. Connect it to Claude, ChatGPT, Cursor or Codex as an MCP server.</p>
+
 ## Contents
 
 - [AI Developer Tools](#ai-developer-tools)
@@ -26,6 +39,7 @@ If you find this helpful, please give us a Star!
   - [AI Infographic Generators](#ai-infographic-generators)
   - [AI Influencer Generators](#ai-influencer-generators)
   - [AI UGC Tools](#ai-ugc-tools)
+  - [AI Social Media Research Tools](#ai-social-media-research-tools)
 - [AI Sales Tools](#ai-sales-tools)
   - [AI Sales Assistants](#ai-sales-assistants)
   - [AI Prospecting & Cold Email Tools](#ai-prospecting---cold-email-tools)
@@ -57,7 +71,6 @@ If you find this helpful, please give us a Star!
 - [AI Legal Tools](#ai-legal-tools)
 
 ## AI Developer Tools
-- [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time.
 
 ### AI Coding Assistants
 
@@ -68,7 +81,7 @@ If you find this helpful, please give us a Star!
 - [Phind](https://aitools.inc/tools/phind) - From idea to code in record time [![link]](https://www.phind.com/search?home=true)
 - [Code Snippets AI](https://aitools.inc/tools/code-snippets-ai) - Revolutionize your coding workflow [![link]](https://codesnippets.ai/)
 - [Workik AI](https://aitools.inc/tools/workik-ai) - Code smarter with context-aware assistance [![link]](https://workik.com/)
-- [Orkas](https://github.com/Orkas-AI/Orkas) - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat. Coordinates local coding agents. [![link]](https://orkas.ai/?source=gh_aitinc)
+- [Orkas](https://github.com/Orkas-AI/Orkas) - Coordinate local coding agents from one chat [![link]](https://orkas.ai/)
 
 ### AI Code Review Tools
 
@@ -76,7 +89,8 @@ If you find this helpful, please give us a Star!
 - [Sourcery](https://aitools.inc/tools/sourcery) - Supercharge your code reviews [![link]](https://sourcery.ai/)
 - [Bito AI](https://aitools.inc/tools/bito-ai) - Supercharge your coding productivity [![link]](https://bito.ai/)
 - [Metabob](https://aitools.inc/tools/metabob) - Uncover hidden errors in your codebase [![link]](https://metabob.com/)
-- [Gito](https://github.com/Nayjest/Gito) - AI code reviewer for GitHub Actions or local use, compatible with any LLM and integrated with Jira/Linear [![link]](https://github.com/Nayjest/Gito)
+- [Gito](https://github.com/Nayjest/Gito) - Review pull requests with any LLM [![link]](https://github.com/Nayjest/Gito)
+- [Codeflash](https://www.codeflash.ai/) - Optimize Python code performance automatically [![link]](https://www.codeflash.ai/)
 
 ### AI SQL Tools
 
@@ -145,7 +159,7 @@ If you find this helpful, please give us a Star!
 - [Quattr](https://aitools.inc/tools/quattr) - Unlock your site's organic growth potential [![link]](https://www.quattr.com/)
 - [Writeseed](https://aitools.inc/tools/writeseed) - Transform your ideas into polished prose [![link]](https://writeseed.com/)
 - [SEO AI](https://aitools.inc/tools/seo-ai) - Unlock top search positions for your website [![link]](https://seo.ai/)
-- [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads — connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP [![link]](https://github.com/nowork-studio/NotFair)
+- [NotFair](https://github.com/nowork-studio/notfair-plugin) - Run SEO and ad campaigns from Claude Code [![link]](https://github.com/nowork-studio/notfair-plugin)
 
 ### AI Landing Page Generators
 
@@ -170,6 +184,10 @@ If you find this helpful, please give us a Star!
 
 - [Uplifted AI](https://aitools.inc/tools/uplifted-ai) - Transform customers into your best marketers [![link]](https://www.uplifted.ai/)
 - [UGCscripts](https://aitools.inc/tools/ugcscripts) - Craft compelling UGC scripts effortlessly [![link]](https://www.ugcscripts.com/)
+
+### AI Social Media Research Tools
+
+- [Klint](https://tryklint.ai/) - Give your AI agent eyes on social media [![link]](https://tryklint.ai/?utm_source=github&utm_medium=awesome-ai-tools&utm_campaign=sponsor)
 
 ## AI Sales Tools
 
