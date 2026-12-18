@@ -13,13 +13,13 @@ If you find this helpful, please give us a Star!
 <p align="center">
   <a href="https://tryklint.ai/?utm_source=github&utm_medium=awesome-ai-tools&utm_campaign=sponsor">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AI-Tools-Inc/Awesome-AI-Tools/main/klint_sponsor_dark.png">
-      <img src="https://raw.githubusercontent.com/AI-Tools-Inc/Awesome-AI-Tools/main/klint_sponsor.png" alt="Klint: social media context for your AI agent" width="100%">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AI-Tools-Inc/Awesome-AI-Tools/main/klint_sponsor_adapter_dark.png">
+      <img src="https://raw.githubusercontent.com/AI-Tools-Inc/Awesome-AI-Tools/main/klint_sponsor_adapter.png" alt="Klint connects TikTok, Instagram, YouTube, X, Reddit and LinkedIn to Claude, ChatGPT, Cursor and Codex: social media context for your agent" width="760">
     </picture>
   </a>
 </p>
 
-<p align="center"><b><a href="https://tryklint.ai/?utm_source=github&utm_medium=awesome-ai-tools&utm_campaign=sponsor">Klint</a></b> gives your AI agent social media context: spot trends, find influencers and see what's working on TikTok, Instagram, YouTube, X, Reddit and LinkedIn. Connect it to Claude, ChatGPT, Cursor or Codex as an MCP server.</p>
+<p align="center"><a href="https://tryklint.ai/?utm_source=github&utm_medium=awesome-ai-tools&utm_campaign=sponsor"><b>Try Klint free →</b></a> &nbsp;·&nbsp; 3,000 free credits, no card</p>
 
 ## Contents
 
