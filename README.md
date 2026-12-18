@@ -103,6 +103,7 @@ If you find this helpful, please give us a Star!
 - [10web](https://aitools.inc/tools/10web) - Transform your ideas into high-performance websites [![link]](https://10web.io/)
 - [Bubble](https://aitools.inc/tools/bubble) - Build powerful web apps visually [![link]](https://bubble.io/)
 - [Dorik](https://aitools.inc/tools/dorik) - Transform ideas into professional websites [![link]](https://dorik.com/)
+- [Taskade Genesis](https://aitools.inc/tools/taskade) - Turn one prompt into a working hosted app [![link]](https://www.taskade.com/)
 
 ## AI Marketing Tools
 
