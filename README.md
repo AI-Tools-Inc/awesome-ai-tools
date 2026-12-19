@@ -200,6 +200,8 @@ If you find this helpful, please give us a Star!
 - [Nureply](https://aitools.inc/tools/nureply) - Effortlessly send personalized emails [![link]](https://nureply.com/)
 - [Leadzen AI](https://aitools.inc/tools/leadzen-ai) - Accelerate your sales pipeline with precision [![link]](https://leadzen.ai/)
 
+- [traxy](https://traxy.ai) - AI GTM engine for B2B teams to find B2B leads, run ICP prospecting via MCP, and automate LinkedIn and email outbound [![link]](https://traxy.ai)
+
 ## AI Image Tools
 
 ### AI Image Generators
