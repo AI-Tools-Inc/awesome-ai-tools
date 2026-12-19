@@ -189,6 +189,7 @@ If you find this helpful, please give us a Star!
 ### AI Sales Assistants
 
 - [REP AI](https://aitools.inc/tools/rep-ai) - Transform window shoppers into loyal customers [![link]](https://www.hellorep.ai/)
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, and CRM sync [![link]](https://agents.needmomentum.com)
 
 ### AI Prospecting & Cold Email Tools
 
