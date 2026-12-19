@@ -90,6 +90,7 @@ If you find this helpful, please give us a Star!
 - [Metabob](https://aitools.inc/tools/metabob) - Uncover hidden errors in your codebase [![link]](https://metabob.com/)
 - [Gito](https://github.com/Nayjest/Gito) - Review pull requests with any LLM [![link]](https://github.com/Nayjest/Gito)
 - [Codeflash](https://www.codeflash.ai/) - Optimize Python code performance automatically [![link]](https://www.codeflash.ai/)
+- [SuperDiffs](https://www.superdiffs.com/) - Pull request reviews that flag only bugs it can show will break [![link]](https://www.superdiffs.com/)
 
 ### AI SQL Tools
 
