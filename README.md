@@ -145,6 +145,7 @@ If you find this helpful, please give us a Star!
 - [Vizard](https://aitools.inc/tools/vizard) - Transform lengthy content into captivating clips [![link]](https://vizard.ai/)
 - [Chopcast](https://aitools.inc/tools/chopcast) - Turn long videos into bite-sized social content [![link]](https://www.chopcast.io/)
 - [Wisecut AI](https://aitools.inc/tools/wisecut-ai) - Transform long videos into viral-worthy clips [![link]](https://www.wisecut.ai/)
+- [aiclip](https://clippingaifree.com/) - Free browser-local long-video clipper with audio-peak detection, 9:16 reframing, and desktop FFmpeg export commands [![link]](https://clippingaifree.com/)
 
 ### AI SEO Tools
 
