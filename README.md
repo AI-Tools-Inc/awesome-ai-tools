@@ -340,6 +340,7 @@ If you find this helpful, please give us a Star!
 - [Speechwrite](https://aitools.inc/tools/speechwrite) - Increase your productivity with efficient dictation [![link]](https://www.speechwrite.com/)
 - [Sonix AI](https://aitools.inc/tools/sonix-ai) - Simple transcription with instant speech-to-text conversion [![link]](https://sonix.ai/)
 - [Turboscribe](https://aitools.inc/tools/turboscribe) - Turn your meetings, podcasts, and videos into text [![link]](https://turboscribe.ai/)
+- [ReMynd](https://remyndai.com) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support [![link]](https://remyndai.com/)
 
 ### AI Audio Translators
 
