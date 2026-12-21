@@ -272,6 +272,7 @@ If you find this helpful, please give us a Star!
 - [Autodesk Flow Studio](https://aitools.inc/tools/wonder-studio) - Bring CG characters to life effortlessly [![link]](https://www.autodesk.com/products/flow-studio)
 - [Vidnoz](https://aitools.inc/tools/vidnoz) - Turn text into professional videos [![link]](https://www.vidnoz.com)
 - [HeyGen](https://aitools.inc/tools/heygen) - Scale your video content effortlessly [![link]](https://www.heygen.com/)
+- [NENE Video Motion](https://nene.video/claude-motion) - Create 60fps code-driven motion graphics, launch promos, and explainers via web or zero-auth remote MCP, no login required to try [![link]](https://nene.video/claude-motion)
 
 ### AI Video Editors
 
