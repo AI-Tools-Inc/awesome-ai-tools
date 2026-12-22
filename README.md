@@ -346,6 +346,7 @@ If you find this helpful, please give us a Star!
 - [Happy Scribe](https://aitools.inc/tools/happy-scribe) - Transcribe audio and add subtitles effortlessly [![link]](https://www.happyscribe.com/)
 - [Wordly](https://aitools.inc/tools/wordly) - Break language barriers at your events [![link]](https://www.wordly.ai/)
 - [Wavel AI](https://aitools.inc/tools/wavel-ai) - Break language barriers in your videos [![link]](https://wavel.ai/)
+- [PTALK Yibobo 4G AI Pocket Translator](https://en.ptalkai.com/products/yibobo-4g-ai-translator) - Portable 4G AI voice translator for real-time multilingual conversation [![link]](https://en.ptalkai.com/)
 
 ### AI Voice Enhancers
 
