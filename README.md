@@ -296,6 +296,7 @@ If you find this helpful, please give us a Star!
 - [Wisecut AI](https://aitools.inc/tools/wisecut-ai) - Transform long videos into viral-worthy clips [![link]](https://www.wisecut.ai/)
 - [OpusClip](https://aitools.inc/tools/opusclip) - Repurpose your videos into social media gold [![link]](https://www.opus.pro/)
 - [Submagic](https://aitools.inc/tools/submagic) - Unleash your content's viral potential [![link]](https://www.submagic.co/)
+- [ClipReap](https://github.com/xxrenzhe/ai-video-clipper-benchmark) - Turn long YouTube videos and Twitch VODs into captioned 9:16 Shorts without cropping slides or HUDs [![link]](https://freeaiclipper.com/youtube-to-shorts)
 
 ### AI Dubbing Tools
 
