@@ -296,6 +296,7 @@ If you find this helpful, please give us a Star!
 - [Wisecut AI](https://aitools.inc/tools/wisecut-ai) - Transform long videos into viral-worthy clips [![link]](https://www.wisecut.ai/)
 - [OpusClip](https://aitools.inc/tools/opusclip) - Repurpose your videos into social media gold [![link]](https://www.opus.pro/)
 - [Submagic](https://aitools.inc/tools/submagic) - Unleash your content's viral potential [![link]](https://www.submagic.co/)
+- [Vireeli](https://vireeli.com/) - Turn a talking video into a captioned vertical short [![link]](https://vireeli.com/)
 
 ### AI Dubbing Tools
 
