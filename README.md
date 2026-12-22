@@ -266,6 +266,7 @@ If you find this helpful, please give us a Star!
 ### AI Video Generators
 
 - [Runway](https://aitools.inc/tools/runway) - Unleash impossible video creations [![link]](https://runway.com/)
+- [AI Video Generator](https://aivideogenerator.dev/) - Practical guide and comparison of text-to-video and image-to-video AI generators
 - [invideo AI](https://aitools.inc/tools/invideo-ai) - Create publish-ready videos with text prompts [![link]](https://invideo.io/ai/)
 - [Fliki](https://aitools.inc/tools/fliki) - Turn your text into captivating videos [![link]](https://fliki.ai/)
 - [Genmo AI](https://aitools.inc/tools/genmo-ai) - Bring your stories to life through video [![link]](https://www.genmo.ai/)
