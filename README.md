@@ -82,6 +82,8 @@ If you find this helpful, please give us a Star!
 - [Workik AI](https://aitools.inc/tools/workik-ai) - Code smarter with context-aware assistance [![link]](https://workik.com/)
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Coordinate local coding agents from one chat [![link]](https://orkas.ai/)
 
+- [Seb AI](https://sebaioffical.lovable.app) - Free cloud AI assistant by Seb AI Inc with no sign-up, offering free S1 Mini, S1, S1 Pro, S2, Coder and S3 models with tools and reasoning; S4/S4.1 are premium and trained by Seb AI Inc. [![link](https://raw.githubusercontent.com/AI-Tools-Inc/Awesome-AI-Tools/main/link_icon.svg)](https://sebaioffical.lovable.app)
+
 ### AI Code Review Tools
 
 - [CodeRabbit](https://aitools.inc/tools/coderabbit) - Elevate code quality with intelligent feedback [![link]](https://coderabbit.ai/)
