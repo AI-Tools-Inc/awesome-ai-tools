@@ -284,6 +284,7 @@ If you find this helpful, please give us a Star!
 - [Clipchamp](https://aitools.inc/tools/clipchamp) - Transform your footage into captivating videos [![link]](https://clipchamp.com/)
 - [Vmaker AI](https://aitools.inc/tools/vmaker-ai) - Turn ordinary footage into captivating stories [![link]](https://www.vmaker.com/)
 - [HitPaw AI](https://aitools.inc/tools/hitpaw-ai) - Remove unwanted elements from your videos and images [![link]](https://www.hitpaw.com/)
+- [VibeRoll](https://viberoll.richexplorer.com/) - $29 once, no subscription: turn a talking-head recording into a 9:16 reel with word-synced captions and B-roll on Mac or Windows [![link]](https://viberoll.richexplorer.com/)
 
 ### AI Video Clip & Short Form Video Generators
 
