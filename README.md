@@ -272,6 +272,7 @@ If you find this helpful, please give us a Star!
 - [Autodesk Flow Studio](https://aitools.inc/tools/wonder-studio) - Bring CG characters to life effortlessly [![link]](https://www.autodesk.com/products/flow-studio)
 - [Vidnoz](https://aitools.inc/tools/vidnoz) - Turn text into professional videos [![link]](https://www.vidnoz.com)
 - [HeyGen](https://aitools.inc/tools/heygen) - Scale your video content effortlessly [![link]](https://www.heygen.com/)
+- [MartLLM](https://martllm.com) - Generate images, video, music and speech from one key, with each call priced before it runs [![link]](https://martllm.com/docs/mcp)
 
 ### AI Video Editors
 
