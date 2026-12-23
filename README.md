@@ -272,6 +272,7 @@ If you find this helpful, please give us a Star!
 - [Autodesk Flow Studio](https://aitools.inc/tools/wonder-studio) - Bring CG characters to life effortlessly [![link]](https://www.autodesk.com/products/flow-studio)
 - [Vidnoz](https://aitools.inc/tools/vidnoz) - Turn text into professional videos [![link]](https://www.vidnoz.com)
 - [HeyGen](https://aitools.inc/tools/heygen) - Scale your video content effortlessly [![link]](https://www.heygen.com/)
+- [Bonega.ai](https://bonega.ai/en) - Make short clips from text or a photo, then extend them [![link]](https://bonega.ai/en)
 
 ### AI Video Editors
 
