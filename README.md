@@ -340,6 +340,7 @@ If you find this helpful, please give us a Star!
 - [Speechwrite](https://aitools.inc/tools/speechwrite) - Increase your productivity with efficient dictation [![link]](https://www.speechwrite.com/)
 - [Sonix AI](https://aitools.inc/tools/sonix-ai) - Simple transcription with instant speech-to-text conversion [![link]](https://sonix.ai/)
 - [Turboscribe](https://aitools.inc/tools/turboscribe) - Turn your meetings, podcasts, and videos into text [![link]](https://turboscribe.ai/)
+- [Cue by Sophon](https://heycue.io) - Ambient desktop AI assistant for macOS and Windows with local meeting transcription, push-to-talk dictation, and on-device Gemma 4 text polishing (permanent Free tier available).
 
 ### AI Audio Translators
 
