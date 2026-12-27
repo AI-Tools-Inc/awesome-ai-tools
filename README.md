@@ -81,6 +81,7 @@ If you find this helpful, please give us a Star!
 - [Code Snippets AI](https://aitools.inc/tools/code-snippets-ai) - Revolutionize your coding workflow [![link]](https://codesnippets.ai/)
 - [Workik AI](https://aitools.inc/tools/workik-ai) - Code smarter with context-aware assistance [![link]](https://workik.com/)
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Coordinate local coding agents from one chat [![link]](https://orkas.ai/)
+- [Alook](https://github.com/alookai/alook) - Open-source multiplayer team chat for humans and local coding agents [![link]](https://alook.ai/)
 
 ### AI Code Review Tools
 
