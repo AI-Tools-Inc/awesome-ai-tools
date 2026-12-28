@@ -384,5 +384,5 @@ If you find this helpful, please give us a Star!
 - [AI Lawyer](https://aitools.inc/tools/ai-lawyer-pro) - Effortlessly automate legal tasks [![link]](https://ailawyer.pro/)
 
 [link]: https://raw.githubusercontent.com/AI-Tools-Inc/Awesome-AI-Tools/main/link_icon.svg "Link Icon"
-- [IPtorch](https://iptorch.com/) - Mechanical prior-art patent search and element-by-element claim-chart software across 7.2M US/EP patents [![link]](https://iptorch.com/)
+- [IPtorch](https://iptorch.com/) - Mechanical prior-art patent search and element-by-element claim-chart software across 6.2M US/EP patents [![link]](https://iptorch.com/)
 
