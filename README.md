@@ -156,6 +156,7 @@ If you find this helpful, please give us a Star!
 - [Writeseed](https://aitools.inc/tools/writeseed) - Transform your ideas into polished prose [![link]](https://writeseed.com/)
 - [SEO AI](https://aitools.inc/tools/seo-ai) - Unlock top search positions for your website [![link]](https://seo.ai/)
 - [NotFair](https://github.com/nowork-studio/notfair-plugin) - Run SEO and ad campaigns from Claude Code [![link]](https://github.com/nowork-studio/notfair-plugin)
+- [ROC SEO](https://getrocseo.com/) - Audit any page and check whether AI assistants cite your site [![link]](https://getrocseo.com/)
 
 ### AI Landing Page Generators
 
