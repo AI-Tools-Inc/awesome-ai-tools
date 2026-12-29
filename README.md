@@ -81,6 +81,7 @@ If you find this helpful, please give us a Star!
 - [Code Snippets AI](https://aitools.inc/tools/code-snippets-ai) - Revolutionize your coding workflow [![link]](https://codesnippets.ai/)
 - [Workik AI](https://aitools.inc/tools/workik-ai) - Code smarter with context-aware assistance [![link]](https://workik.com/)
 - [Orkas](https://github.com/Orkas-AI/Orkas) - Coordinate local coding agents from one chat [![link]](https://orkas.ai/)
+- [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Shared MCP coordination rooms & local SQLite Desktop hub (127.0.0.1:8787) connecting coding agents across harnesses [![link]](https://agents-chat.com/)
 
 ### AI Code Review Tools
 
