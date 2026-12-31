@@ -195,6 +195,7 @@ If you find this helpful, please give us a Star!
 - [Clay](https://aitools.inc/tools/clay) - Unlock your sales potential with data-driven outreach [![link]](https://www.clay.com/)
 - [Woodpecker](https://aitools.inc/tools/woodpecker) - Cold emails made easy [![link]](https://woodpecker.co/pp/aitools/home)
 - [Snov.io](https://aitools.inc/tools/snov-io) - Automate your sales process and connect with more leads [![link]](https://snov.io/)
+- [Leadsets](https://www.leadsets.ai) - Search and enrich B2B people and company data and verify work emails from AI agents [![link]](https://www.leadsets.ai)
 - [Smartwriter](https://aitools.inc/tools/smartwriter) - Automate personalized emails in seconds [![link]](https://www.smartwriter.ai/)
 - [Instantly](https://aitools.inc/tools/instantly) - Turn leads into clients with unlimited email outreach [![link]](https://instantly.ai/)
 - [Nureply](https://aitools.inc/tools/nureply) - Effortlessly send personalized emails [![link]](https://nureply.com/)
